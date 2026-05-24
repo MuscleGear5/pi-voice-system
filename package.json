@@ -1,0 +1,10 @@
+{
+  "name": "pi-voice-system",
+  "version": "1.0.0",
+  "description": "Cross-platform voice system for Pi AI assistant - TTS, STT, wake word, sound effects",
+  "keywords": ["pi-package", "voice", "tts", "stt", "wake-word"],
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "dependencies": {}
+}
